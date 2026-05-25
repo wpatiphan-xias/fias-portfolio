@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+  font-family: "Inter";
+  src: url("~/assets/fonts/inter/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("~/assets/fonts/inter/Inter-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  src: url("~/assets/fonts/ibmPlexThai/ibm-plex-sans-thai-regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Thai";
+  src: url("~/assets/fonts/ibmPlexThai/ibm-plex-sans-thai-700.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("~/assets/fonts/geistMono/GeistMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root,
+[data-theme="light"] {
+  --color-base-100: #ffffff;
+  --color-base-200: #f8fafc;
+  --color-base-300: #f1f5f9;
+
+  --border-default: #e2e8f0;
+  --border-hover: #cbd5e1;
+
+  --text-default: #0f172a;
+  --text-muted: #64748b;
+
+  --color-primary: #00dc82;
+  --color-primary-hover: #00c16a;
+}
+
+[data-theme="dark"] {
+  --color-base-100: #020420;
+  --color-base-200: #0f172a;
+  --color-base-300: #1e293b;
+
+  --border-default: #1e293b;
+  --border-hover: #334155;
+
+  --text-default: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --color-primary: #00dc82;
+  --color-primary-hover: #00c16a;
+}
+@theme {
+  --font-sans: "Inter", "IBM Plex Sans Thai", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+}
+
+@layer base {
+  :root {
+    font-family: var(--font-sans);
+  }
+  .border-default {
+    border-color: var(--border-default);
+  }
+  .border-hover {
+    border-color: var(--border-hover);
+  }
+  .text-default {
+    color: var(--text-default);
+  }
+  .text-muted {
+    color: var(--text-muted);
+  }
+}
