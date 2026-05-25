@@ -186,7 +186,7 @@
         <div class="flex flex-col gap-16">
           <div>
             <h1 class="text-default mb-4 text-5xl font-bold tracking-tight">Patiphan Wannasuth</h1>
-            <h3 class="text-default text-xl font-medium">Senior Fullstack Engineer</h3>
+            <h3 class="text-primary text-xl font-medium">Senior Fullstack Engineer</h3>
             <h3 class="text-muted mt-1 text-base">
               Specialized in Nuxt & Node Hybrid Architecture
             </h3>
